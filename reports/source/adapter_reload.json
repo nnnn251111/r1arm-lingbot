@@ -1,0 +1,6 @@
+{
+  "exact_tensor_parity": true,
+  "tensors": 612,
+  "source": "preflight/checkpoints/000002",
+  "formal_training": false
+}

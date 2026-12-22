@@ -1,0 +1,32 @@
+{
+  "config": "configs/train_20k_noeval.json",
+  "launch": "scripts/train_20k_noeval.sh",
+  "status": "parsed and validated; formal run not started",
+  "rationale": "2x peak LR, 2x warmup steps; 20k update initial budget; original distillation and PEFT targets unchanged",
+  "batch_per_rank": 8,
+  "global_batch": 16,
+  "workers_per_rank": 4,
+  "steps": 20000,
+  "warmup_steps": 2000,
+  "peak_lr": 5e-05,
+  "final_lr": 5e-06,
+  "eval_steps": 0,
+  "save_freq": 500,
+  "approx_dataset_passes": 24.536114092930532,
+  "pure_train_hours_at_4_4s_step": 24.444444444444443,
+  "lr_samples": {
+    "0": 2.4987506246876563e-08,
+    "500": 1.2518740629685157e-05,
+    "1000": 2.501249375312344e-05,
+    "2000": 5e-05,
+    "5000": 4.6985571585149876e-05,
+    "10000": 3.140708399750594e-05,
+    "15000": 1.3037278782052863e-05,
+    "20000": 5e-06
+  },
+  "limitations": [
+    "No convergence or stability claim at the new LR",
+    "Validation boundary root cause not fully reproduced; scheduled validation disabled by user request",
+    "No formal checkpoint exists from the failed 500-step run; this is a fresh base initialization"
+  ]
+}

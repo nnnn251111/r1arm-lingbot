@@ -1,0 +1,16 @@
+{
+  "log": "logs/train_20261221_055229.log",
+  "completed_train_updates": 500,
+  "validation_completed": true,
+  "eval_loss_at_500": 0.2811,
+  "failure": "backward checkpoint recompute during update 501",
+  "logged_training_peak_gib_min": 22.27,
+  "logged_training_peak_gib_max": 22.28,
+  "oom_allocated_gib": 22.67,
+  "oom_free_mib": 34.06,
+  "failed_allocation_mib": 44,
+  "formal_checkpoints": [],
+  "hypothesis": "Final eval_batch remains in function scope and consumes GPU storage during next training update; isolated boundary reproduction pending.",
+  "followup": "User disabled scheduled evaluation; boundary experiment stopped before completion. Retained eval_batch remains a code-level hypothesis, not a completed A/B proof.",
+  "new_config": "configs/train_20k_noeval.json"
+}
